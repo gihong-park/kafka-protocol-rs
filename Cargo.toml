@@ -1,5 +1,5 @@
-[workspace]
-members = ["protocol_codegen"]
+#[workspace]
+#members = ["protocol_codegen"]
 
 [package]
 name = "kafka-protocol"
